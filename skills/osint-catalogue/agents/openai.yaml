@@ -1,0 +1,4 @@
+interface:
+  display_name: "Catalogue Intelligence"
+  short_description: "Analyze tools and snapshots"
+  default_prompt: "Use $osint-catalogue to complete this research task and verify the result."

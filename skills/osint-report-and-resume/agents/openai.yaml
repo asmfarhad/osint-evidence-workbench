@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reports and Checkpoints"
+  short_description: "Report and resume evidence"
+  default_prompt: "Use $osint-report-and-resume to complete this research task and verify the result."

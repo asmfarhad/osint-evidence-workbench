@@ -1,0 +1,4 @@
+interface:
+  display_name: "Public Source Search"
+  short_description: "Find primary public sources"
+  default_prompt: "Use $osint-public-search to complete this research task and verify the result."

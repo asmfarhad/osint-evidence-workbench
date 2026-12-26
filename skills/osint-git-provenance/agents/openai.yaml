@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git and ZIP Provenance"
+  short_description: "Verify archives and releases"
+  default_prompt: "Use $osint-git-provenance to complete this research task and verify the result."

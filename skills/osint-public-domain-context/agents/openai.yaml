@@ -1,0 +1,4 @@
+interface:
+  display_name: "Public Domain Context"
+  short_description: "Review passive domain records"
+  default_prompt: "Use $osint-public-domain-context to complete this research task and verify the result."

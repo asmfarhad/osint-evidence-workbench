@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Workflow Labs"
+  short_description: "Practise reproducible research"
+  default_prompt: "Use $osint-workflow-labs to complete this research task and verify the result."

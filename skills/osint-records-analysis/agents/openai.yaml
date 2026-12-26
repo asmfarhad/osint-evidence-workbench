@@ -1,0 +1,4 @@
+interface:
+  display_name: "Records and Data"
+  short_description: "Analyze records and datasets"
+  default_prompt: "Use $osint-records-analysis to complete this research task and verify the result."

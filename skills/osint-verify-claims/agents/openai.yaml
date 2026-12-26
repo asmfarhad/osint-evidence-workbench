@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claim Verification"
+  short_description: "Audit claims and evidence"
+  default_prompt: "Use $osint-verify-claims to complete this research task and verify the result."

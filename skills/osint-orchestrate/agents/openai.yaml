@@ -1,0 +1,4 @@
+interface:
+  display_name: "OSINT Research Lead"
+  short_description: "Plan and resume research"
+  default_prompt: "Use $osint-orchestrate to complete this research task and verify the result."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Media Verification"
+  short_description: "Verify public media context"
+  default_prompt: "Use $osint-media-verification to complete this research task and verify the result."

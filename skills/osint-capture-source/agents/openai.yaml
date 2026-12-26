@@ -1,0 +1,4 @@
+interface:
+  display_name: "Source Capture"
+  short_description: "Preserve exact source bytes"
+  default_prompt: "Use $osint-capture-source to complete this research task and verify the result."

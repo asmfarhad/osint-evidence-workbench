@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Boundaries"
+  short_description: "Handle research data carefully"
+  default_prompt: "Use $osint-research-safety to complete this research task and verify the result."
